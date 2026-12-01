@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="detail_call_restaurant">Gọi cho quán</string>
+    <string name="detail_menu_caption">Tham khảo món ăn và giá tại quán</string>
+    <string name="detail_review_count">%1$d nhận xét</string>
+    <string name="detail_first_review">Chưa có nhận xét. Hãy chia sẻ trải nghiệm đầu tiên của bạn.</string>
+    <string name="detail_review_caption">Một vài chia sẻ của bạn giúp mọi người dễ chọn quán hơn.</string>
+    <string name="detail_your_rating">Bạn chấm mấy sao?</string>
+</resources>

@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="form_toolbar_title">Thêm địa điểm</string>
+    <string name="form_intro_title">Lưu lại một quán ngon.</string>
+    <string name="form_intro_body">Một địa chỉ mới cho những lần muốn ăn ngon. Bắt đầu với tên quán và nơi bạn tìm thấy quán.</string>
+    <string name="form_required_title">Thông tin chính</string>
+    <string name="form_required_note">Các mục có dấu * là bắt buộc.</string>
+    <string name="form_optional_title">Thêm một chút chi tiết</string>
+    <string name="form_optional_note">Không bắt buộc, nhưng giúp bạn tìm lại quán dễ hơn.</string>
+    <string name="form_cuisine_label">Loại món ăn</string>
+    <string name="form_cuisine_hint">Ví dụ: Món Việt, Món Hàn, Cà phê</string>
+    <string name="form_district_label">Khu vực</string>
+    <string name="form_hours_label">Giờ mở cửa</string>
+    <string name="form_phone_label">Số điện thoại</string>
+    <string name="form_save">Lưu địa điểm</string>
+    <string name="form_name_required">Nhập tên quán để tiếp tục.</string>
+    <string name="form_address_required">Nhập địa chỉ để tìm lại quán.</string>
+</resources>

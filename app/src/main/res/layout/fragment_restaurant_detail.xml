@@ -1,0 +1,112 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent" android:layout_height="match_parent"
+    android:background="@color/surface_soft" android:orientation="vertical">
+    <LinearLayout android:layout_width="match_parent" android:layout_height="64dp"
+        android:paddingStart="12dp" android:paddingEnd="12dp" android:gravity="center_vertical"
+        android:orientation="horizontal">
+        <ImageButton android:id="@+id/back_button" android:layout_width="48dp" android:layout_height="48dp"
+            android:background="?attr/selectableItemBackgroundBorderless" android:contentDescription="@string/back"
+            android:src="@drawable/ic_back" app:tint="@color/text_primary" />
+        <TextView android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1"
+            android:paddingStart="8dp" android:paddingEnd="8dp" android:fontFamily="sans-serif-medium"
+            android:text="@string/restaurant_detail_title" android:textColor="@color/text_primary" android:textSize="17sp" />
+        <ImageButton android:id="@+id/favorite_button" android:layout_width="48dp" android:layout_height="48dp"
+            android:background="?attr/selectableItemBackgroundBorderless" android:contentDescription="@string/add_favorite"
+            android:src="@drawable/ic_favorite_border" app:tint="@color/brand_orange" />
+    </LinearLayout>
+    <ProgressBar android:id="@+id/progress" android:layout_width="36dp" android:layout_height="36dp"
+        android:layout_gravity="center_horizontal" android:layout_margin="24dp" android:contentDescription="@string/loading" />
+    <TextView android:id="@+id/not_found_text" android:layout_width="match_parent" android:layout_height="wrap_content"
+        android:padding="24dp" android:gravity="center" android:text="@string/restaurant_not_found"
+        android:textColor="@color/text_secondary" android:textSize="16sp" android:visibility="gone" />
+    <ScrollView android:id="@+id/detail_scroll" android:layout_width="match_parent" android:layout_height="0dp"
+        android:layout_weight="1" android:clipToPadding="false" android:fillViewport="true" android:visibility="gone">
+        <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:paddingStart="20dp" android:paddingTop="4dp" android:paddingEnd="20dp" android:paddingBottom="32dp"
+            android:orientation="vertical">
+            <com.google.android.material.card.MaterialCardView android:layout_width="match_parent" android:layout_height="220dp"
+                app:cardBackgroundColor="@color/surface" app:cardCornerRadius="24dp" app:cardElevation="0dp" app:strokeWidth="0dp">
+                <ImageView android:id="@+id/restaurant_image" android:layout_width="match_parent" android:layout_height="match_parent"
+                    android:importantForAccessibility="no" android:scaleType="centerCrop" android:src="@drawable/ic_restaurant" />
+            </com.google.android.material.card.MaterialCardView>
+            <TextView android:id="@+id/category_text" android:layout_width="wrap_content" android:layout_height="wrap_content"
+                android:layout_marginTop="20dp" android:fontFamily="sans-serif-medium" android:textColor="@color/brand_green" android:textSize="13sp" />
+            <TextView android:id="@+id/name_text" android:layout_width="match_parent" android:layout_height="wrap_content"
+                android:layout_marginTop="6dp" android:accessibilityHeading="true" android:fontFamily="sans-serif"
+                android:textColor="@color/text_primary" android:textSize="28sp" android:textStyle="bold" />
+            <TextView android:id="@+id/rating_text" android:layout_width="wrap_content" android:layout_height="wrap_content"
+                android:layout_marginTop="12dp" android:background="@drawable/detail_rating_background" android:drawableStart="@drawable/ic_star"
+                android:drawablePadding="6dp" android:gravity="center_vertical" android:paddingStart="10dp" android:paddingTop="7dp"
+                android:paddingEnd="12dp" android:paddingBottom="7dp" android:textColor="@color/text_primary" android:textSize="14sp" />
+            <com.google.android.material.button.MaterialButton android:id="@+id/write_review_button"
+                style="@style/Widget.FoodReview.Button.Outlined" android:layout_width="match_parent" android:layout_height="wrap_content"
+                android:layout_marginTop="16dp" android:text="@string/write_review" />
+            <com.google.android.material.card.MaterialCardView android:layout_width="match_parent" android:layout_height="wrap_content"
+                android:layout_marginTop="20dp" app:cardBackgroundColor="@color/surface" app:cardCornerRadius="20dp" app:cardElevation="0dp"
+                app:strokeColor="@color/outline" app:strokeWidth="1dp">
+                <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:padding="18dp" android:orientation="vertical">
+                    <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="horizontal">
+                        <ImageView android:layout_width="22dp" android:layout_height="22dp" android:importantForAccessibility="no" android:src="@drawable/ic_place" app:tint="@color/brand_green" />
+                        <LinearLayout android:layout_width="0dp" android:layout_height="wrap_content" android:layout_marginStart="12dp" android:layout_weight="1" android:orientation="vertical">
+                            <TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:text="@string/address_detail_label" android:textColor="@color/text_secondary" android:textSize="12sp" />
+                            <TextView android:id="@+id/address_text" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="4dp" android:lineSpacingExtra="3dp" android:textColor="@color/text_primary" android:textSize="15sp" />
+                        </LinearLayout>
+                    </LinearLayout>
+                    <View android:layout_width="match_parent" android:layout_height="1dp" android:layout_marginTop="16dp" android:layout_marginBottom="16dp" android:background="@color/outline" />
+                    <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="horizontal">
+                        <ImageView android:layout_width="22dp" android:layout_height="22dp" android:importantForAccessibility="no" android:src="@drawable/ic_clock" app:tint="@color/brand_green" />
+                        <LinearLayout android:layout_width="0dp" android:layout_height="wrap_content" android:layout_marginStart="12dp" android:layout_weight="1" android:orientation="vertical">
+                            <TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:text="@string/opening_hours_label" android:textColor="@color/text_secondary" android:textSize="12sp" />
+                            <TextView android:id="@+id/opening_hours_text" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="4dp" android:textColor="@color/text_primary" android:textSize="15sp" />
+                        </LinearLayout>
+                    </LinearLayout>
+                    <LinearLayout android:id="@+id/phone_section" android:layout_width="match_parent" android:layout_height="wrap_content"
+                        android:layout_marginTop="18dp" android:background="@drawable/detail_phone_background" android:clickable="true" android:focusable="true"
+                        android:foreground="?attr/selectableItemBackground" android:gravity="center_vertical" android:minHeight="58dp" android:padding="12dp" android:orientation="horizontal">
+                        <ImageView android:layout_width="22dp" android:layout_height="22dp" android:importantForAccessibility="no" android:src="@drawable/ic_phone" app:tint="@color/brand_green" />
+                        <LinearLayout android:layout_width="0dp" android:layout_height="wrap_content" android:layout_marginStart="12dp" android:layout_weight="1" android:orientation="vertical">
+                            <TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:fontFamily="sans-serif-medium" android:text="@string/detail_call_restaurant" android:textColor="@color/brand_green" android:textSize="14sp" />
+                            <TextView android:id="@+id/phone_text" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="2dp" android:textColor="@color/text_secondary" android:textSize="13sp" />
+                        </LinearLayout>
+                        <ImageView android:layout_width="20dp" android:layout_height="20dp" android:importantForAccessibility="no" android:src="@drawable/detail_ic_arrow" app:tint="@color/brand_green" />
+                    </LinearLayout>
+                </LinearLayout>
+            </com.google.android.material.card.MaterialCardView>
+            <com.google.android.material.card.MaterialCardView android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="20dp"
+                app:cardBackgroundColor="@color/surface" app:cardCornerRadius="20dp" app:cardElevation="0dp" app:strokeColor="@color/outline" app:strokeWidth="1dp">
+                <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:padding="18dp" android:orientation="vertical">
+                    <TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:accessibilityHeading="true" android:fontFamily="sans-serif" android:text="@string/dishes_title" android:textColor="@color/text_primary" android:textSize="21sp" android:textStyle="bold" />
+                    <TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="4dp" android:text="@string/detail_menu_caption" android:textColor="@color/text_secondary" android:textSize="13sp" />
+                    <TextView android:id="@+id/empty_dishes_text" android:layout_width="match_parent" android:layout_height="wrap_content" android:paddingTop="16dp" android:paddingBottom="4dp" android:text="@string/empty_dishes" android:textColor="@color/text_secondary" android:textSize="14sp" />
+                    <LinearLayout android:id="@+id/dishes_container" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="8dp" android:orientation="vertical" />
+                </LinearLayout>
+            </com.google.android.material.card.MaterialCardView>
+            <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="28dp" android:gravity="center_vertical" android:orientation="horizontal">
+                <TextView android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:accessibilityHeading="true" android:text="@string/reviews_title" android:textColor="@color/text_primary" android:textSize="21sp" android:textStyle="bold" />
+                <TextView android:id="@+id/review_count_text" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginStart="12dp" android:textColor="@color/text_secondary" android:textSize="13sp" />
+            </LinearLayout>
+            <TextView android:id="@+id/empty_reviews_text" android:layout_width="match_parent" android:layout_height="wrap_content" android:paddingTop="12dp" android:paddingBottom="8dp" android:lineSpacingExtra="3dp" android:text="@string/detail_first_review" android:textColor="@color/text_secondary" android:textSize="14sp" />
+            <LinearLayout android:id="@+id/reviews_container" android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="vertical" />
+            <com.google.android.material.card.MaterialCardView android:id="@+id/review_form" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="24dp"
+                app:cardBackgroundColor="@color/surface" app:cardCornerRadius="20dp" app:cardElevation="0dp" app:strokeColor="@color/outline" app:strokeWidth="1dp">
+                <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:padding="18dp" android:orientation="vertical">
+                    <TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:accessibilityHeading="true" android:text="@string/write_review" android:textColor="@color/text_primary" android:textSize="21sp" android:textStyle="bold" />
+                    <TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="6dp" android:lineSpacingExtra="3dp" android:text="@string/detail_review_caption" android:textColor="@color/text_secondary" android:textSize="13sp" />
+                    <com.google.android.material.textfield.TextInputLayout style="@style/Widget.MaterialComponents.TextInputLayout.OutlinedBox" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="20dp" android:hint="@string/review_author_hint" app:boxCornerRadiusTopStart="12dp" app:boxCornerRadiusTopEnd="12dp" app:boxCornerRadiusBottomStart="12dp" app:boxCornerRadiusBottomEnd="12dp" app:boxStrokeColor="@color/brand_green">
+                        <com.google.android.material.textfield.TextInputEditText android:id="@+id/author_input" android:layout_width="match_parent" android:layout_height="wrap_content" android:autofillHints="name" android:inputType="textPersonName|textCapWords" android:singleLine="true" android:textColor="@color/text_primary" android:textSize="15sp" />
+                    </com.google.android.material.textfield.TextInputLayout>
+                    <TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="16dp" android:labelFor="@id/rating_input" android:text="@string/detail_your_rating" android:textColor="@color/text_secondary" android:textSize="13sp" />
+                    <RatingBar android:id="@+id/rating_input" style="?android:attr/ratingBarStyle" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="4dp" android:contentDescription="@string/rating_input_label" android:numStars="5" android:progressTint="@color/brand_orange" android:rating="5" android:secondaryProgressTint="@color/outline" android:stepSize="1" />
+                    <com.google.android.material.textfield.TextInputLayout style="@style/Widget.MaterialComponents.TextInputLayout.OutlinedBox" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="12dp" android:hint="@string/review_comment_hint" app:boxCornerRadiusTopStart="12dp" app:boxCornerRadiusTopEnd="12dp" app:boxCornerRadiusBottomStart="12dp" app:boxCornerRadiusBottomEnd="12dp" app:boxStrokeColor="@color/brand_green">
+                        <com.google.android.material.textfield.TextInputEditText android:id="@+id/review_input" android:layout_width="match_parent" android:layout_height="wrap_content" android:gravity="top|start" android:inputType="textMultiLine|textCapSentences" android:minLines="3" android:textColor="@color/text_primary" android:textSize="15sp" />
+                    </com.google.android.material.textfield.TextInputLayout>
+                    <TextView android:id="@+id/message_text" android:layout_width="match_parent" android:layout_height="wrap_content" android:accessibilityLiveRegion="polite" android:paddingTop="12dp" android:textColor="@color/brand_green" android:textSize="14sp" android:visibility="gone" />
+                    <ProgressBar android:id="@+id/review_progress" android:layout_width="28dp" android:layout_height="28dp" android:layout_gravity="center_horizontal" android:layout_marginTop="12dp" android:contentDescription="@string/saving" android:visibility="gone" />
+                    <com.google.android.material.button.MaterialButton android:id="@+id/submit_review_button" style="@style/Widget.FoodReview.Button" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="16dp" android:text="@string/submit_review" />
+                </LinearLayout>
+            </com.google.android.material.card.MaterialCardView>
+        </LinearLayout>
+    </ScrollView>
+</LinearLayout>

@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="detail_call_restaurant">Call the restaurant</string>
+    <string name="detail_menu_caption">Explore the menu and prices</string>
+    <string name="detail_review_count">%1$d reviews</string>
+    <string name="detail_first_review">No reviews yet. Be the first to share your experience.</string>
+    <string name="detail_review_caption">Your experience helps others find their next favorite place.</string>
+    <string name="detail_your_rating">How would you rate it?</string>
+</resources>

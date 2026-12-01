@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="form_toolbar_title">Add a place</string>
+    <string name="form_intro_title">Remember a great meal.</string>
+    <string name="form_intro_body">A new spot for the next time you crave something good. Start with its name and where you found it.</string>
+    <string name="form_required_title">The essentials</string>
+    <string name="form_required_note">Fields marked * are required.</string>
+    <string name="form_optional_title">A few more details</string>
+    <string name="form_optional_note">Optional details make your place easier to find later.</string>
+    <string name="form_cuisine_label">Cuisine</string>
+    <string name="form_cuisine_hint">Example: Vietnamese, Korean, Coffee</string>
+    <string name="form_district_label">Area</string>
+    <string name="form_hours_label">Opening hours</string>
+    <string name="form_phone_label">Phone number</string>
+    <string name="form_save">Save place</string>
+    <string name="form_name_required">Enter the restaurant name to continue.</string>
+    <string name="form_address_required">Enter an address to find this place later.</string>
+</resources>

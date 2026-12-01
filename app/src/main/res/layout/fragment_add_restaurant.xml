@@ -1,0 +1,144 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent" android:layout_height="match_parent"
+    android:background="@color/surface_soft" android:orientation="vertical">
+
+    <LinearLayout android:layout_width="match_parent" android:layout_height="64dp"
+        android:gravity="center_vertical" android:orientation="horizontal"
+        android:paddingStart="12dp" android:paddingEnd="20dp">
+        <ImageButton android:id="@+id/back_button" android:layout_width="48dp"
+            android:layout_height="48dp" android:padding="12dp"
+            android:background="?attr/selectableItemBackgroundBorderless"
+            android:contentDescription="@string/back" android:src="@drawable/ic_back"
+            app:tint="@color/brand_green" />
+        <TextView android:layout_width="0dp" android:layout_height="wrap_content"
+            android:layout_weight="1" android:layout_marginStart="8dp"
+            android:text="@string/form_toolbar_title" android:textColor="@color/text_primary"
+            android:textSize="18sp" android:textStyle="bold" />
+    </LinearLayout>
+
+    <androidx.core.widget.NestedScrollView android:layout_width="match_parent"
+        android:layout_height="0dp" android:layout_weight="1"
+        android:clipToPadding="false" android:fillViewport="true">
+        <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:orientation="vertical" android:paddingStart="20dp" android:paddingEnd="20dp"
+            android:paddingTop="8dp" android:paddingBottom="24dp">
+            <TextView android:layout_width="match_parent" android:layout_height="wrap_content"
+                android:accessibilityHeading="true" android:text="@string/form_intro_title"
+                android:textColor="@color/text_primary" android:textSize="28sp" android:textStyle="bold" />
+            <TextView android:layout_width="match_parent" android:layout_height="wrap_content"
+                android:layout_marginTop="8dp" android:lineSpacingExtra="3dp"
+                android:text="@string/form_intro_body" android:textColor="@color/text_secondary"
+                android:textSize="14sp" />
+
+            <com.google.android.material.card.MaterialCardView android:layout_width="match_parent"
+                android:layout_height="wrap_content" android:layout_marginTop="24dp"
+                app:cardBackgroundColor="@color/surface" app:cardCornerRadius="20dp"
+                app:cardElevation="0dp" app:strokeColor="@color/outline" app:strokeWidth="1dp">
+                <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+                    android:orientation="vertical" android:padding="18dp">
+                    <TextView android:layout_width="match_parent" android:layout_height="wrap_content"
+                        android:accessibilityHeading="true" android:text="@string/form_required_title"
+                        android:textColor="@color/text_primary" android:textSize="17sp" android:textStyle="bold" />
+                    <TextView android:layout_width="match_parent" android:layout_height="wrap_content"
+                        android:layout_marginTop="4dp" android:text="@string/form_required_note"
+                        android:textColor="@color/text_secondary" android:textSize="12sp" />
+                    <com.google.android.material.textfield.TextInputLayout
+                        android:id="@+id/name_field" style="@style/Widget.FoodReview.FormField"
+                        android:layout_width="match_parent" android:layout_height="wrap_content"
+                        android:layout_marginTop="18dp" android:hint="@string/name_label"
+                        app:placeholderText="@string/name_hint">
+                        <com.google.android.material.textfield.TextInputEditText
+                            android:id="@+id/name_input" style="@style/Widget.FoodReview.FormInput"
+                            android:layout_width="match_parent" android:layout_height="wrap_content"
+                            android:imeOptions="actionNext" android:inputType="textCapWords" android:maxLines="1" />
+                    </com.google.android.material.textfield.TextInputLayout>
+                    <com.google.android.material.textfield.TextInputLayout
+                        android:id="@+id/address_field" style="@style/Widget.FoodReview.FormField"
+                        android:layout_width="match_parent" android:layout_height="wrap_content"
+                        android:layout_marginTop="16dp" android:hint="@string/address_label"
+                        app:placeholderText="@string/address_hint">
+                        <com.google.android.material.textfield.TextInputEditText
+                            android:id="@+id/address_input" style="@style/Widget.FoodReview.FormInput"
+                            android:layout_width="match_parent" android:layout_height="wrap_content"
+                            android:imeOptions="actionNext" android:inputType="textPostalAddress|textCapSentences"
+                            android:maxLines="3" />
+                    </com.google.android.material.textfield.TextInputLayout>
+                </LinearLayout>
+            </com.google.android.material.card.MaterialCardView>
+
+            <com.google.android.material.card.MaterialCardView android:layout_width="match_parent"
+                android:layout_height="wrap_content" android:layout_marginTop="16dp"
+                app:cardBackgroundColor="@color/surface" app:cardCornerRadius="20dp"
+                app:cardElevation="0dp" app:strokeColor="@color/outline" app:strokeWidth="1dp">
+                <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+                    android:orientation="vertical" android:padding="18dp">
+                    <TextView android:layout_width="match_parent" android:layout_height="wrap_content"
+                        android:accessibilityHeading="true" android:text="@string/form_optional_title"
+                        android:textColor="@color/text_primary" android:textSize="17sp" android:textStyle="bold" />
+                    <TextView android:layout_width="match_parent" android:layout_height="wrap_content"
+                        android:layout_marginTop="4dp" android:text="@string/form_optional_note"
+                        android:textColor="@color/text_secondary" android:textSize="12sp" />
+                    <com.google.android.material.textfield.TextInputLayout
+                        style="@style/Widget.FoodReview.FormField" android:layout_width="match_parent"
+                        android:layout_height="wrap_content" android:layout_marginTop="18dp"
+                        android:hint="@string/form_cuisine_label" app:placeholderText="@string/form_cuisine_hint">
+                        <com.google.android.material.textfield.TextInputEditText
+                            android:id="@+id/cuisine_input" style="@style/Widget.FoodReview.FormInput"
+                            android:layout_width="match_parent" android:layout_height="wrap_content"
+                            android:imeOptions="actionNext" android:inputType="textCapSentences" android:maxLines="1" />
+                    </com.google.android.material.textfield.TextInputLayout>
+                    <com.google.android.material.textfield.TextInputLayout
+                        style="@style/Widget.FoodReview.FormField" android:layout_width="match_parent"
+                        android:layout_height="wrap_content" android:layout_marginTop="16dp"
+                        android:hint="@string/form_district_label" app:placeholderText="@string/district_hint">
+                        <com.google.android.material.textfield.TextInputEditText
+                            android:id="@+id/district_input" style="@style/Widget.FoodReview.FormInput"
+                            android:layout_width="match_parent" android:layout_height="wrap_content"
+                            android:imeOptions="actionNext" android:inputType="textCapSentences" android:maxLines="1" />
+                    </com.google.android.material.textfield.TextInputLayout>
+                    <com.google.android.material.textfield.TextInputLayout
+                        style="@style/Widget.FoodReview.FormField" android:layout_width="match_parent"
+                        android:layout_height="wrap_content" android:layout_marginTop="16dp"
+                        android:hint="@string/form_hours_label" app:placeholderText="@string/opening_hours_hint">
+                        <com.google.android.material.textfield.TextInputEditText
+                            android:id="@+id/opening_hours_input" style="@style/Widget.FoodReview.FormInput"
+                            android:layout_width="match_parent" android:layout_height="wrap_content"
+                            android:imeOptions="actionNext" android:inputType="textCapSentences" android:maxLines="1" />
+                    </com.google.android.material.textfield.TextInputLayout>
+                    <com.google.android.material.textfield.TextInputLayout
+                        style="@style/Widget.FoodReview.FormField" android:layout_width="match_parent"
+                        android:layout_height="wrap_content" android:layout_marginTop="16dp"
+                        android:hint="@string/form_phone_label" app:placeholderText="@string/phone_hint">
+                        <com.google.android.material.textfield.TextInputEditText
+                            android:id="@+id/phone_input" style="@style/Widget.FoodReview.FormInput"
+                            android:layout_width="match_parent" android:layout_height="wrap_content"
+                            android:imeOptions="actionDone" android:inputType="phone" android:maxLines="1" />
+                    </com.google.android.material.textfield.TextInputLayout>
+                </LinearLayout>
+            </com.google.android.material.card.MaterialCardView>
+
+            <TextView android:id="@+id/message_text" android:layout_width="match_parent"
+                android:layout_height="wrap_content" android:layout_marginTop="16dp"
+                android:accessibilityLiveRegion="polite" android:textColor="@color/brand_orange"
+                android:textSize="14sp" android:visibility="gone" />
+            <ProgressBar android:id="@+id/progress" android:layout_width="32dp"
+                android:layout_height="32dp" android:layout_gravity="center_horizontal"
+                android:layout_marginTop="12dp" android:contentDescription="@string/saving"
+                android:indeterminateTint="@color/brand_green" android:visibility="gone" />
+        </LinearLayout>
+    </androidx.core.widget.NestedScrollView>
+
+    <View android:layout_width="match_parent" android:layout_height="1dp" android:background="@color/outline" />
+    <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+        android:background="@color/surface" android:gravity="center_vertical" android:orientation="horizontal"
+        android:paddingStart="20dp" android:paddingTop="8dp" android:paddingEnd="20dp" android:paddingBottom="12dp">
+        <com.google.android.material.button.MaterialButton android:id="@+id/cancel_button"
+            style="@style/Widget.FoodReview.Button.Outlined" android:layout_width="0dp"
+            android:layout_height="56dp" android:layout_weight="1" android:text="@string/cancel" />
+        <com.google.android.material.button.MaterialButton android:id="@+id/save_button"
+            style="@style/Widget.FoodReview.Button" android:layout_width="0dp" android:layout_height="56dp"
+            android:layout_marginStart="12dp" android:layout_weight="2" android:text="@string/form_save" />
+    </LinearLayout>
+</LinearLayout>

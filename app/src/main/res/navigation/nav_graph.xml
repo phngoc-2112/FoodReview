@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<navigation xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:id="@+id/nav_graph"
+    app:startDestination="@id/restaurantListFragment">
+
+    <fragment
+        android:id="@+id/restaurantListFragment"
+        android:name="com.example.foodreview.ui.RestaurantListFragment"
+        android:label="@string/restaurant_list_title">
+        <action
+            android:id="@+id/action_list_to_add"
+            app:destination="@id/addRestaurantFragment" />
+        <action
+            android:id="@+id/action_list_to_detail"
+            app:destination="@id/restaurantDetailFragment" />
+    </fragment>
+
+    <fragment
+        android:id="@+id/addRestaurantFragment"
+        android:name="com.example.foodreview.ui.AddRestaurantFragment"
+        android:label="@string/add_restaurant" />
+
+    <fragment
+        android:id="@+id/restaurantDetailFragment"
+        android:name="com.example.foodreview.ui.RestaurantDetailFragment"
+        android:label="@string/restaurant_detail_title">
+        <argument android:name="restaurantId" app:argType="long" />
+    </fragment>
+</navigation>
